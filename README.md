@@ -78,3 +78,7 @@ Test overrides: `SMART_SWITCHER_UPDATE_API` (release JSON URL), `SMART_SWITCHER_
 ## Support
 
 If you find Smart Switcher useful, you can support its development: https://donatello.to/MicsGame
+
+## Licences
+
+Interface icons are from [Lucide](https://lucide.dev) (ISC, see [third_party/LUCIDE-LICENSE.txt](third_party/LUCIDE-LICENSE.txt)).

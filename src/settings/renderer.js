@@ -3,10 +3,10 @@ const $$ = s => [...document.querySelectorAll(s)];
 
 let state = { config: {}, status: {}, log: [] };
 
-// ───── line icons: 24 box, 1.5 px stroke that does not scale (vector-effect in styles.css) ─────
+// ───── line icons from Lucide (lucide-static 1.88.0, ISC, third_party/LUCIDE-LICENSE.txt): 24 box, original elements, 1.5 px stroke that does not scale (vector-effect in styles.css) ─────
 const ICONS = {
-  x: '<path d="M18 6L6 18M6 6l12 12"/>',
-  arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  x: '<path d="M18 6 6 18" /><path d="m6 6 12 12" />',  // Lucide x
+  arrow: '<path d="M5 12h14" /><path d="m12 5 7 7-7 7" />',  // Lucide arrow-right
 };
 function icon(name) {
   const e = document.createElement('span');
